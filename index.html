@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Book - Advanced Search & Filtering</title>
+    <link rel="stylesheet" href="CSS.css">
+    <script src="Javascript.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🍳 Recipe Book</h1>
+            <p>Organize, search, and manage your favorite recipes</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Add/Edit Recipe Form -->
+            <section class="form-section">
+                <h2 id="form-title">Add New Recipe</h2>
+                <div id="message-container"></div>
+                <form id="recipe-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="recipe-title">Recipe Title *</label>
+                            <input type="text" id="recipe-title" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cuisine-type">Cuisine Type *</label>
+                            <select id="cuisine-type" required>
+                                <option value="">Select Cuisine</option>
+                                <option value="Italian">Italian</option>
+                                <option value="Mexican">Mexican</option>
+                                <option value="Chinese">Chinese</option>
+                                <option value="Indian">Indian</option>
+                                <option value="American">American</option>
+                                <option value="French">French</option>
+                                <option value="Japanese">Japanese</option>
+                                <option value="Mediterranean">Mediterranean</option>
+                                <option value="Thai">Thai</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="ingredients">Ingredients *</label>
+                            <textarea id="ingredients" placeholder="Enter ingredients separated by commas or new lines" required></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="instructions">Instructions</label>
+                            <textarea id="instructions" placeholder="Enter cooking instructions"></textarea>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 10px;">
+                        <button type="submit" class="btn btn-primary" id="submit-btn">Add Recipe</button>
+                        <button type="button" class="btn btn-secondary" id="cancel-btn" style="display: none;">Cancel</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Search and Filter Section -->
+            <section class="search-section">
+                <h2>Search & Filter Recipes</h2>
+                <div class="search-grid">
+                    <div class="form-group">
+                        <label for="search-input">Search by Title or Ingredients</label>
+                        <input type="text" id="search-input" placeholder="Type to search...">
+                    </div>
+                    <div class="form-group">
+                        <label for="filter-cuisine">Filter by Cuisine</label>
+                        <select id="filter-cuisine">
+                            <option value="">All Cuisines</option>
+                            <option value="Italian">Italian</option>
+                            <option value="Mexican">Mexican</option>
+                            <option value="Chinese">Chinese</option>
+                            <option value="Indian">Indian</option>
+                            <option value="American">American</option>
+                            <option value="French">French</option>
+                            <option value="Japanese">Japanese</option>
+                            <option value="Mediterranean">Mediterranean</option>
+                            <option value="Thai">Thai</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="button" class="btn btn-secondary" id="clear-filters">Clear All</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recipes Display Section -->
+            <section class="recipes-section">
+                <h2> Your Recipe Collection</h2>
+                <div id="recipes-container" class="recipe-grid">
+                    <!-- Recipes will be dynamically inserted here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <style ></style>
+</body>
+</html>
